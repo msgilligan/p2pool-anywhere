@@ -71,16 +71,16 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1794639279,
-        "narHash": "sha256-DvSPlAhXKrBznITYGU4AsJDA7CbDQXyo++SwTh4Vw1c=",
+        "lastModified": 1796226303,
+        "narHash": "sha256-zw6KSImUopiRqbqTyuJIMeETD/eQWIVTPbFqyfvKBYo=",
         "owner": "p2poolv2",
         "repo": "p2poolv2",
-        "rev": "18adc94a1907b23de2b20e94485213106c6b7754",
+        "rev": "096012b50eddedb6d55c5e18df76b7a043716246",
         "type": "github"
       },
       "original": {
         "owner": "p2poolv2",
-        "ref": "v0.18.0",
+        "ref": "pull/823/head",
         "repo": "p2poolv2",
         "type": "github"
       }
