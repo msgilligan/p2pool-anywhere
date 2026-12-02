@@ -3,7 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
-    p2poolv2.url = "github:p2poolv2/p2poolv2/v0.18.0";
+    p2poolv2.url = "github:p2poolv2/p2poolv2/pull/823/head";
   };
 
   outputs =
