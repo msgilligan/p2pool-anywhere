@@ -32,15 +32,15 @@
       overlays.testnet5 = final: prev: {
         bitcoind-testnet5 = prev.bitcoind.overrideAttrs (old: {
           pname = "bitcoind-testnet5";
-          version = "32.1-unstable-2026-11-14";
+          version = "32.1-unstable-2026-11-22";
 
           # Head of https://github.com/bitcoin/bitcoin/pull/35861 (includes the Testnet5 genesis block).
           # fetchgit rather than fetchFromGitHub: the repo uses export-subst, so GitHub
           # tarballs are not byte-identical to the git tree.
           src = final.fetchgit {
             url = "https://github.com/bitcoin/bitcoin.git";
-            rev = "ee505609676a10c389da5962b25a2c0080b9df57";
-            hash = "sha256-pIkVK8/TEuNkez+NpgAo88JV9AOiAvbDwgC88Jm1oLE=";
+            rev = "f57b52aeea413e92394a740dd1fb562cbaa4c25c";
+            hash = "sha256-RWllg4Dveiyzi+e295wlZ7TPxLNCG4xur+bxITys0tc=";
           };
 
           # Nixpkgs checks the GPG-signed SHA256SUMS of the release tarball here,
