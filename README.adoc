@@ -13,13 +13,13 @@ NOTE:: This is work-in-progress and will be adding service and VM definitions th
 To install P2Poolv2 you can use:
 
 ----
-nix profile install github:msgilligan/p2pool-anywhere
+nix profile install github:p2poolv2/p2pool-anywhere
 ----
 
 To install bitcoind-testnet5:
 
 ----
-nix profile install github:msgilligan/p2pool-anywhere#bitcoind-testnet5
+nix profile install github:p2poolv2/p2pool-anywhere#bitcoind-testnet5
 ----
 
 == Overlays
@@ -30,5 +30,3 @@ nix profile install github:msgilligan/p2pool-anywhere#bitcoind-testnet5
 == References
 
 * https://docs.p2poolv2.org/nix/[P2Poolv2 Docs - Nix Section]
-
-
