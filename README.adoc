@@ -27,6 +27,9 @@ nix profile install github:p2poolv2/p2pool-anywhere#bitcoind-testnet5
 `testnet5`:: `nixpkgs` overlay that adds `bitcoind-testnet5` package.
 
 
-== References
+== Documentation
 
+Documentation for this project is a work-in-progress. Initial efforts will focus on this README and some additional, topic-specific documents in the `doc` directory.
+
+* xref:doc/rpi5-install.adoc[Libre Board / Raspberry Pi CM5 Installation]
 * https://docs.p2poolv2.org/nix/[P2Poolv2 Docs - Nix Section]

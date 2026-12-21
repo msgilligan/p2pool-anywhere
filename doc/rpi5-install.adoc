@@ -1,0 +1,42 @@
+= Libre Board and Raspberry Pi CM5 Installation
+
+These are preliminary instructions for how to install on the https://www.256foundation.org[256 Foundation's] https://libreboard.org[Libre Board] and https://www.raspberrypi.com/products/compute-module-5/[Raspberry Pi Compute Module 5] hardware.
+
+== Preview Installation Instructions
+
+These instructions are based upon the unreleased, experimental files, but give an idea of what we are working on.
+
+For testing flexibility, we run `bitcoind` and `p2poolv2` inside a systemd-nspawn container rather than directly on the host NixOS. It is also possible to deploy all services to the host NixOS.
+
+=== Get the P2Poolv2 Deployment Flake and set your configuration
+
+. `git clone <TBD>`
+. `cd <dir>`
+. `vi local.config`
+
+You'll need to set your hostname, network information, SSH keys, etc.
+
+=== Format the NVMe and install NixOS
+
+. Write the https://github.com/nvmd/nixos-raspberrypi#installer-configurations[installer SD card image] from https://github.com/nvmd/nixos-raspberrypi[nvmd/nixos-raspberrypi] to a USB stick and boot the Pi 5 with it.
+. On your development system, enter a development shell and use `nixos-anywhere` to format the NVMe and Install NixOS on the remote system.
+.. `nix develop`
+.. `nixos-anywhere --flake .#<hostname> root@<address>`
+
+WARNING: Using https://github.com/nix-community/nixos-anywhere[nixos-anywhere] and https://github.com/nix-community/disko[Disko] will wipe the NVMe drive, so should only be used for an initial installation.
+
+=== Deploy the P2Poolv2 container
+
+. Build the container closure
+.. `nix build .#packages.default.aarch64-linux`
+.. Note that the package path is reversed (it should be `aarch64-linux.default`, TBD)
+. Copy the configuration + updated binaries to the Pi
+.. nix copy --to ssh://nixos@<address> ./result
+. Build/rebuild the container
+.. ssh -t nixos@<address> "$(readlink ./result)/bin/container" create --update-changed
+
+NOTE:: These commands can easily be combined into a simple shell script.
+
+=== Connect your Miner
+
+TBD
