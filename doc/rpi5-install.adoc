@@ -40,3 +40,8 @@ NOTE:: These commands can easily be combined into a simple shell script.
 === Connect your Miner
 
 TBD
+
+=== Tested Raspberry Pi CM5 Hardware
+
+We have been testing a https://www.raspberrypi.com/products/cm5-dev-kit/[Raspberry Pi Development Kit for Compute Module 5] which _includes_ a CM5 with 4 GB RAM. Although CM5s can be hard to find, the **Development Kit** seems to be in-stock at many distributors.
+
